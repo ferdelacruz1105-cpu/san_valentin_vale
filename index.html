@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti, vale 💖</title>
+
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Música -->
+<audio id="musica" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Ventana 1 -->
+<div class="window active" id="inicio">
+  <div class="title-bar">para vale 🤍 MI PERSONA FAVORITA 🤍</div>
+  <div class="content">
+    <p>🥰 ABRIR SORPRESA ESPECIAL ✨</p>
+    <button onclick="abrirPregunta()">✨ Haz clic… tengo algo que pedirte 🥰</button>
+  </div>
+</div>
+
+<!-- Ventana 2 -->
+<div class="window" id="pregunta">
+  <div class="title-bar">🤍 PREGUNTA IMPORTANTE 🤍</div>
+  <div class="content">
+    <h2>¿Quieres ser mi San Valentín? 🤍</h2>
+    <p>Mi respuesta ya la sabes… ahora quiero la tuya 🥰</p>
+    <p>No es válido una respuesta como NO 😌</p>
+
+    <button onclick="aceptar()">🤍 Sí, acepto con todo mi corazón 🤍</button>
+    <button onclick="rechazar()">No acepto 💔</button>
+
+    <p id="error"></p>
+  </div>
+</div>
+
+<!-- Ventana 3 -->
+<div class="window" id="final">
+  <div class="content final">
+    <img src="foto_vale.jpeg" class="foto-final" alt="Nosotros">
+    <h1>Te amo vale 🤍🥰</h1>
+    <p>🥰 Haberte conocido siempre será mi recuerdo favorito mi AMOR 🥰</p>
+    <p>🥰 Que felicidad al saber que tengo una maravillosa y hermosa mujer a mi lado🥰</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
